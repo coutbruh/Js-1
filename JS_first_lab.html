@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script >
+        let admin=0;
+        let name="John";
+        admin=name;
+        alert(admin)
+    </script>
+    <script>
+        let a = prompt("Первое число?", 1);
+        let b = prompt("Второе число?", 2);
+        alert(Number(a) + Number(b)); // 12
+    </script>
+    <script>
+        for (let i=2;i<=10;i++)
+        {
+         alert(i)   
+        }
+    </script>
+    <script>
+        let i = 0;
+        while (i<3) 
+        {
+        i++
+        alert( `number ${i}!` );
+        }
+    </script>
+    <script>
+    let ch1 =prompt("ввести число, большее 100.")
+    while(ch1<100){ch1=prompt("ввести число, большее 100.")}
+    </script>
+    <script>
+        let n = 10;
+        for (let i = 2; i <= n; i++) {
+            let prostoe = true;
+            
+            for (let j = 2; j < i; j++) {
+                if (i % j === 0) {
+                    prostoe = false;
+                }
+            }
+            
+            if (prostoe === true) {
+                alert(i);
+            }
+        }
+    </script>
+</body>
+</html>
